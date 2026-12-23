@@ -34,12 +34,11 @@ curl -L -o ~/.local/share/editar-video/models/ggml-small-q5_1.bin \
   https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small-q5_1.bin
 ```
 
-## Chaves (opcionais)
+## Chave (opcional)
 
-Ficam fora do repositório. Nunca as coloque aqui.
+Fica fora do repositório. Nunca a coloque aqui.
 
 - `~/.config/editar-video/gemini.key`: gera a narração com voz sintética. Sem ela, grave a própria voz.
-- `~/.config/editar-video/sfxmint.key`: baixa novos efeitos sonoros.
 
 ## Usar
 

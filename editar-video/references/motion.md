@@ -95,7 +95,7 @@ Ache o nome com `node <skill>/scripts/icones.mjs buscar docker` e escreva-o por 
 
 Os de humor e jogo pedem uma piada ou assunto que os justifique; num vídeo sóbrio, destoam. Para teclas marcadas uma a uma use `tecla`; para digitação longa ao fundo, um só `digitacao`.
 
-Originais em `~/video-editor/sons/baixados/<nome>/`, com ordem e recortes em `cortes.json`. Para somar sons: ponha o arquivo na pasta, meça duração e silêncio, anote o corte se precisar e rode `python3 <skill>/scripts/sfx.py importar-pasta ~/video-editor/sons/baixados`. Você não ouve: diga o que mediu e deixe a pessoa julgar. O SFXMint grátis dá 3 downloads por dia; não contorne a cota.
+Originais em `~/video-editor/sons/baixados/<nome>/`, com ordem e recortes em `cortes.json`. Para somar sons: ponha o arquivo na pasta, meça duração e silêncio, anote o corte se precisar e rode `python3 <skill>/scripts/sfx.py importar-pasta ~/video-editor/sons/baixados`. Você não ouve: diga o que mediu e deixe a pessoa julgar.
 
 ### Objetos 3D
 
