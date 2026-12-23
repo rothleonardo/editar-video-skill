@@ -1,0 +1,10 @@
+{
+ "pessoa": {
+  "sil_s": 5.4,
+  "pausa": 0.3
+ },
+ "techagent": {
+  "sil_s": 6.07,
+  "pausa": 0.28
+ }
+}

@@ -1,0 +1,583 @@
+{
+ "brilho": {
+  "slug": "dikzma-magic-sparkle-shimmer-sound-effect-653987",
+  "corte": [
+   0,
+   1.63
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "964318b7ffef8e84294f8e307c4a7a71977f75f81691658b08101e73a15be2f2",
+  "em": "2026-12-23"
+ },
+ "brilho-2": {
+  "slug": "universfield-magic-spell-02-250240",
+  "corte": [
+   0.05,
+   1.7
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "1c37dbd4dd14b43c844f3d786fce40df0bb1f49ed4519b7c5b4fdc0371b2ac0e",
+  "em": "2026-12-23"
+ },
+ "camera": {
+  "slug": "stevemotion-camera-click-569825",
+  "corte": [
+   0.07,
+   0.5
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "408498415345dff4f3ca453a92a68d387d72dd628b69266cce33a51027a60d17",
+  "em": "2026-12-23"
+ },
+ "chuva": {
+  "slug": "dragon-studio-gentle-rain-07-437321",
+  "corte": [
+   5,
+   35
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "4bbeffc74f48dc64312937451b04081b693602ba5fa53d5607eb986b282ee33f",
+  "em": "2026-12-23"
+ },
+ "clique": {
+  "slug": "dragon-studio-mouse-click-sfx-444806",
+  "corte": [
+   0.1,
+   0.45
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "ed57bcb0e4c0f90f36edd3b02a5a4617b99395dc5506c8c4aab54dc9cbb43d26",
+  "em": "2026-12-23"
+ },
+ "clique-2": {
+  "slug": "dragon-studio-mouse-click-405462",
+  "corte": [
+   0.19,
+   0.41
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "7907b7a9074df79daf2d7ea5adafe7e5e49ae98bed7b284547d57ff2a3ea8353",
+  "em": "2026-12-23"
+ },
+ "digitacao": {
+  "slug": "dragon-studio-typing-keyboard-asmr-356116",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "8c454d6fcc54f701f5caf6722142fe4be03888b97e9ca3d8bbe882d04102a5eb",
+  "em": "2026-12-23"
+ },
+ "enter": {
+  "slug": "dragon-studio-single-key-press-393908 (1)",
+  "corte": [
+   0.02,
+   0.45
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "4c7cd1a6cf4045dcefa3ae3d2bcc38f63c535a426c30f3557a728863fa1f0655",
+  "em": "2026-12-23"
+ },
+ "erro": {
+  "slug": "universfield-error-notification-08-206492",
+  "corte": [
+   0.05,
+   0.8
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "3ec21ad945f8496b48d287eb8a4b5291e9f76f08061f3096c178f932eca37195",
+  "em": "2026-12-23"
+ },
+ "erro-2": {
+  "slug": "chisper-8-bit-error-buzz-634755",
+  "corte": [
+   0,
+   0.38
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "7b1e2c0492677c196ae1a7a0ef54a1a6c5179f06c96e4dac579d2925e798adbe",
+  "em": "2026-12-23"
+ },
+ "glitch": {
+  "slug": "dragon-studio-glitch-effect-1-397982",
+  "corte": [
+   0.08,
+   1.3
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "760b72bdaad71f83350e2ef3a9d037daf58f44855a05a6cce25d990f1ffb888a",
+  "em": "2026-12-23"
+ },
+ "glitch-2": {
+  "slug": "dragon-studio-glitch-effect-1-397982",
+  "corte": [
+   1.35,
+   2.6
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "760b72bdaad71f83350e2ef3a9d037daf58f44855a05a6cce25d990f1ffb888a",
+  "em": "2026-12-23"
+ },
+ "glitch-3": {
+  "slug": "soundreality-glitch-effect-2-530924",
+  "corte": [
+   0,
+   1.1
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "912578f1c92b53ff8dc8a66025b1c84235d1aa510a3a5fda09c1d1e0d2c58e20",
+  "em": "2026-12-23"
+ },
+ "glitch-4": {
+  "slug": "soundreality-glitch-effect-2-530924",
+  "corte": [
+   1.79,
+   2.9
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "912578f1c92b53ff8dc8a66025b1c84235d1aa510a3a5fda09c1d1e0d2c58e20",
+  "em": "2026-12-23"
+ },
+ "glitch-5": {
+  "slug": "soundreality-glitch-effect-2-530924",
+  "corte": [
+   3.93,
+   5
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "912578f1c92b53ff8dc8a66025b1c84235d1aa510a3a5fda09c1d1e0d2c58e20",
+  "em": "2026-12-23"
+ },
+ "impacto": {
+  "slug": "universfield-horror-impact-hit-567238",
+  "corte": [
+   0.04,
+   3.2
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "e59ae4dafafe26763518dbd1820c23dfb3389308c20aa2dfc46e814229c3f7c7",
+  "em": "2026-12-23"
+ },
+ "impacto-2": {
+  "slug": "universfield-cinematic-piano-hit-567216",
+  "corte": [
+   0.1,
+   3.5
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "9e95ca813eda44b17135aa878b4276aaea1ae150896e7650417ac74fda7d39e7",
+  "em": "2026-12-23"
+ },
+ "impacto-3": {
+  "slug": "alex_kizenkov-panned-reverbed-hit-642183",
+  "corte": [
+   0.4,
+   5.2
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "a83b433375927df96d689d2ab925ba54077e37ac54bdc4216267a40137ffcf56",
+  "em": "2026-12-23"
+ },
+ "inicio_jogo": {
+  "slug": "u_xmiiqyhi46-gamestart-272829",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "ad92d9c232e945c5bb3ef941777cd20703f9caf3ef09e875797dee2c2f8e8c32",
+  "em": "2026-12-23"
+ },
+ "item": {
+  "slug": "vadim_makes_sound-retro-arcade-item-pickup-554465",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "2a4e58196669a39bf6ff1f9ad292e99ac657d11cb3fc685885402c851c9c982f",
+  "em": "2026-12-23"
+ },
+ "mastigar": {
+  "slug": "u_scysdwddsp-eating-effect-254996",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "3d0a071f565e00e190f608c814d083dc9355b1247ad8472bc79ca07e1cf906a9",
+  "em": "2026-12-23"
+ },
+ "moeda": {
+  "slug": "chisper-8-bit-coins-collect-triple-634759",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "391dbe2ceabf471724a16cb7464b7c2990b81771fc3bc3239c8f7deaf6543e89",
+  "em": "2026-12-23"
+ },
+ "notificacao": {
+  "slug": "dragon-studio-new-notification-3-398649",
+  "corte": [
+   0,
+   0.5
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "053a2fe627916e048af1ce04b356988f3844754f370ea169f16bdf8f72eb0d07",
+  "em": "2026-12-23"
+ },
+ "notificacao-2": {
+  "slug": "universfield-new-notification-07-210334",
+  "corte": [
+   0.08,
+   0.9
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "748e6d03a559ac909d04b9fa907fca3424c6bf00aa45bcad3f6a07238e58f6cb",
+  "em": "2026-12-23"
+ },
+ "notificacao-3": {
+  "slug": "universfield-new-notification-051-494246",
+  "corte": [
+   0.06,
+   1.6
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "b1559967dedb7994a82371f10cec9f7f3992e6b147b4cd88d62112bcdc3f9ba3",
+  "em": "2026-12-23"
+ },
+ "passos": {
+  "slug": "universfield-cartoon-running-footsteps-250962",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "68624765d88042118e2be093eb8c79ac4ff7456093bfa4d7da3fa161ec37e650",
+  "em": "2026-12-23"
+ },
+ "pop": {
+  "slug": "dragon-studio-clean-minimal-pop-467466",
+  "corte": [
+   0.14,
+   0.4
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "958db4383b77e65b0962e00825190620209d4ac2ad1da91fe3432027e38defcc",
+  "em": "2026-12-23"
+ },
+ "pop-2": {
+  "slug": "dragon-studio-pop-402324",
+  "corte": [
+   0.17,
+   0.4
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "bb343a49535045ee3350f30fe01848ce8f933b1394710a71069c96435116af54",
+  "em": "2026-12-23"
+ },
+ "pop-3": {
+  "slug": "dragon-studio-bubble-pop-406640",
+  "corte": [
+   0,
+   0.35
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "ad3ac668c4e312da136b65b7f74e1a95759f547a3f4e9c210cfa07c692a50747",
+  "em": "2026-12-23"
+ },
+ "pulo": {
+  "slug": "sfxmint-retro-game-jump-01",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "dab35f0cc151f7c8b2932db244701bf87b5d3ce58596a8017b9f42d7e049bb7c",
+  "em": "2026-12-23"
+ },
+ "sopro": {
+  "slug": "dragon-studio-simple-whoosh-382724",
+  "corte": [
+   0.04,
+   0.4
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+  "em": "2026-12-23"
+ },
+ "sopro-2": {
+  "slug": "dragon-studio-whoosh-motion-405445",
+  "corte": [
+   0,
+   0.7
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "a4f01693607a8c0ccabb8ca9b81217c6d464a18e6e8894bcfdf3e1ef6b223525",
+  "em": "2026-12-23"
+ },
+ "sopro-3": {
+  "slug": "fixtheaudio-short-simple-whoosh-609448",
+  "corte": [
+   0.03,
+   0.79
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "35a24c7c6866ab89db7b4cdb6d8f03ffb0b44d046f6a01b2e7ed43f5d012cf59",
+  "em": "2026-12-23"
+ },
+ "sopro-4": {
+  "slug": "sfxmint-throw-whoosh-04",
+  "corte": [
+   0.05,
+   0.55
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "ed60d8bc7ff3a789367aea6009bfb550fd25907f3f53034337505e342b001c4c",
+  "em": "2026-12-23"
+ },
+ "sopro-5": {
+  "slug": "dragon-studio-whoosh-effect-382717",
+  "corte": [
+   0.08,
+   0.4
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "f71ad48a87a65d0a48c7257366660b272ea448be58951b2cc9fde695e9ab9ab4",
+  "em": "2026-12-23"
+ },
+ "sopro-6": {
+  "slug": "sfxmint-axe-swing-10",
+  "corte": [
+   0,
+   0.25
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "df54c045dd8a26d6daec4cc1b5f4db6e5d80c20bebdcc14b3db145a8d512abd9",
+  "em": "2026-12-23"
+ },
+ "sopro_longo": {
+  "slug": "dragon-studio-whoosh-cinematic-376875",
+  "corte": [
+   0.3,
+   1.7
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "ea7eefa6fee1f6f8e08f595b0db5bfa1d941aa8a6c1a8f07a2a4dd02c588bfe4",
+  "em": "2026-12-23"
+ },
+ "sopro_longo-2": {
+  "slug": "lordsonny-whoosh-cinematic-161021",
+  "corte": [
+   0,
+   1.8
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "16f60afb18924c9c444741e0ccf06ebbab2921192c33a93747a036c015d3b119",
+  "em": "2026-12-23"
+ },
+ "sopro_longo-3": {
+  "slug": "dragon-studio-epic-whoosh-478371",
+  "corte": [
+   0,
+   1.6
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "39b16caf2a0641f8f97494392dc960fabf89491ad6381f1b949da771a3f8b3f4",
+  "em": "2026-12-23"
+ },
+ "sopro_longo-4": {
+  "slug": "soundreality-whoosh-end-384629",
+  "corte": [
+   0.2,
+   1.1
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "96638b8f816228f8f0ece477ee08a73e6acaa22f4d55b68d45ebd7b07316569a",
+  "em": "2026-12-23"
+ },
+ "subida": {
+  "slug": "fronbondi_skegs-sfx-cinematic-reversed-snare-riser-sound-effect-503605",
+  "corte": [
+   0.2,
+   1.42
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "c760f316e9a32c574407669cf4f14fdbc08eb6e26f62986d808b163f4f22b5fc",
+  "em": "2026-12-23"
+ },
+ "subida-2": {
+  "slug": "dragon-studio-cinematic-riser-03-414575",
+  "corte": [
+   0.6,
+   3.9
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "5cebd822b5a5efd02d54709395e5ebf38abec3c26b86d2e51dd681c08e8a232e",
+  "em": "2026-12-23"
+ },
+ "subida-3": {
+  "slug": "dragon-studio-swoosh-riser-reverb-390309",
+  "corte": [
+   0.15,
+   4
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "8ab3b3c32d84f1b2dd727fc9d5b1be22139382ebde632ccf4226457218771925",
+  "em": "2026-12-23"
+ },
+ "subida-4": {
+  "slug": "dragon-studio-dramatic-riser-631472",
+  "corte": [
+   3.6,
+   9.5
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "ec5de34c2b2e4e5f102a3f49fb99cc9fbdc5f829d63f2439bf3d360136c01ad3",
+  "em": "2026-12-23"
+ },
+ "sucesso": {
+  "slug": "chisper-success-vibraphone-triad-638320",
+  "corte": [
+   0,
+   2
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "7c83ea5846cf0de773b2abc4b18439d56681a03b78b805bb3f6353796d05489b",
+  "em": "2026-12-23"
+ },
+ "sucesso-2": {
+  "slug": "dragon-studio-game-show-correct-tick-sound-416167",
+  "corte": [
+   0,
+   1.4
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "0b1dcc81dfb8d91d62927b74661b84a2e2b858336d1035630f22056dc48bc557",
+  "em": "2026-12-23"
+ },
+ "sucesso-3": {
+  "slug": "meldix-success-340660",
+  "corte": [
+   0.08,
+   3.2
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "234a990ee382f6fa4d556848787f22a1db8d01cc6708274e734dd25170c60a72",
+  "em": "2026-12-23"
+ },
+ "sucesso-4": {
+  "slug": "vadim_makes_sound-retro-arcade-level-up-552982",
+  "corte": [
+   0,
+   1.3
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "df0486bc27b30ed74ae00a0e21ecfc96c10e91f0362513b900f372019f4dd3ae",
+  "em": "2026-12-23"
+ },
+ "tecla": {
+  "slug": "dragon-studio-typing-keyboard-asmr-356116",
+  "corte": [
+   5.715,
+   5.95
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "8c454d6fcc54f701f5caf6722142fe4be03888b97e9ca3d8bbe882d04102a5eb",
+  "em": "2026-12-23"
+ },
+ "tecla-2": {
+  "slug": "dragon-studio-typing-keyboard-asmr-356116",
+  "corte": [
+   1.135,
+   1.36
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "8c454d6fcc54f701f5caf6722142fe4be03888b97e9ca3d8bbe882d04102a5eb",
+  "em": "2026-12-23"
+ },
+ "tecla-3": {
+  "slug": "dragon-studio-typing-keyboard-asmr-356116",
+  "corte": [
+   4.94,
+   5.2
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "8c454d6fcc54f701f5caf6722142fe4be03888b97e9ca3d8bbe882d04102a5eb",
+  "em": "2026-12-23"
+ },
+ "tecla-4": {
+  "slug": "dragon-studio-typing-keyboard-asmr-356116",
+  "corte": [
+   3.55,
+   3.8
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "8c454d6fcc54f701f5caf6722142fe4be03888b97e9ca3d8bbe882d04102a5eb",
+  "em": "2026-12-23"
+ },
+ "tecla-5": {
+  "slug": "dragon-studio-typing-keyboard-asmr-356116",
+  "corte": [
+   6.155,
+   6.4
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "8c454d6fcc54f701f5caf6722142fe4be03888b97e9ca3d8bbe882d04102a5eb",
+  "em": "2026-12-23"
+ },
+ "torcida": {
+  "slug": "dragon-studio-crowd-cheer-406646",
+  "corte": null,
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "d6832e4bef1f60987c9a8fcabcce5c9967fe3e723afc20c61a9cdf5db6854b87",
+  "em": "2026-12-23"
+ },
+ "trovao": {
+  "slug": "u_q2hb2391vb-thunder-clap-521194",
+  "corte": [
+   0.5,
+   7.1
+  ],
+  "fonte": "baixado pela pessoa",
+  "licenca": "conferir na origem",
+  "sha256_original": "51b7b8fe3d2550bd8c1459213c720870e0fa90faf0850f41465d13037b7bfde5",
+  "em": "2026-12-23"
+ }
+}
