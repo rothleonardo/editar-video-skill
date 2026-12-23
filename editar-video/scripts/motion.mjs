@@ -18,16 +18,19 @@ const args = process.argv.slice(2), op = n => { const i = args.indexOf('--' + n)
 if (!args[0] || args[0].startsWith('-')) { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('*/')[0].slice(23)); process.exit(); }
 const PASTA = path.resolve(args[0]), FPS = 30, SUB = 4;
 // Cada navegador usa ~400 MB; com pouca memoria livre, dois bastam.
-const NAVES = os.availableParallelism() >= 8 && os.freemem() > 2.2e9 ? 3 : 2;
+// No Mac, freemem() ignora a memoria que o sistema libera sob demanda: vale o total.
+const MAC = process.platform === 'darwin';
+const NAVES = os.availableParallelism() >= 8 && (MAC ? os.totalmem() > 12e9 : os.freemem() > 2.2e9) ? 3 : 2;
 const [W, H] = op('formato') === 'longo' ? [1920, 1080] : [1080, 1920];
 const morre = m => { console.error('erro: ' + m); process.exit(1); };
 
 function chromium() {
   if (process.env.CHROMIUM) return process.env.CHROMIUM;
-  const base = path.join(os.homedir(), '.cache/ms-playwright');
+  const base = path.join(os.homedir(), MAC ? 'Library/Caches/ms-playwright' : '.cache/ms-playwright');
   for (const d of fs.existsSync(base) ? fs.readdirSync(base).filter(d => d.startsWith('chromium_headless_shell')).sort().reverse() : []) {
-    const p = path.join(base, d, 'chrome-headless-shell-linux64/chrome-headless-shell'); if (fs.existsSync(p)) return p;
+    for (const s of MAC ? ['mac-arm64', 'mac-x64'] : ['linux64', 'linux-arm64']) { const p = path.join(base, d, `chrome-headless-shell-${s}/chrome-headless-shell`); if (fs.existsSync(p)) return p; }
   }
+  if (MAC) for (const n of ['Google Chrome', 'Chromium']) { const p = `/Applications/${n}.app/Contents/MacOS/${n}`; if (fs.existsSync(p)) return p; }
   for (const c of ['chromium', 'google-chrome-stable']) { const r = spawnSync('which', [c]); if (!r.status) return r.stdout.toString().trim(); }
   morre('nenhum Chromium. Instale com: npx playwright install chromium-headless-shell');
 }
@@ -37,7 +40,7 @@ let SEM_GPU = !!process.env.MOTION_CPU;
 async function abre(html) {
   const perfil = fs.mkdtempSync(path.join(os.tmpdir(), 'motion-'));
   const proc = spawn(chromium(), ['--headless', '--remote-debugging-port=0', '--hide-scrollbars', '--allow-file-access-from-files',
-    '--force-color-profile=srgb', ...(SEM_GPU ? [] : ['--use-gl=angle', '--use-angle=vulkan', '--enable-features=Vulkan', '--ignore-gpu-blocklist', '--enable-gpu-rasterization']), `--user-data-dir=${perfil}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
+    '--force-color-profile=srgb', ...(SEM_GPU ? [] : ['--use-gl=angle', ...(MAC ? ['--use-angle=metal'] : ['--use-angle=vulkan', '--enable-features=Vulkan']), '--ignore-gpu-blocklist', '--enable-gpu-rasterization']), `--user-data-dir=${perfil}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
   const url = await new Promise((ok, no) => { let s = ''; proc.stderr.on('data', d => { s += d; const m = s.match(/ws:\/\/\S+/); if (m) ok(m[0]); }); proc.on('exit', () => no(Error('Chromium nao abriu: ' + s))); });
   const ws = new WebSocket(url); await new Promise(r => ws.onopen = r);
   let n = 0, sessao; const espera = new Map(), erros = [];

@@ -94,7 +94,8 @@ def main():
 
     cli = os.environ.get("WHISPER_CLI") or shutil.which("whisper-cli")
     if not cli:
-        sys.exit("erro: whisper-cli nao encontrado. Instale com: sudo pacman -S whisper-cpp")
+        sys.exit("erro: whisper-cli nao encontrado. Instale com: "
+                 + ("brew install whisper.cpp" if sys.platform == "darwin" else "sudo pacman -S whisper-cpp"))
     model = MODELS / f"ggml-{a.modelo}.bin"
     if not model.exists():
         sys.exit(f"erro: modelo ausente: {model}\nBaixe de https://huggingface.co/ggerganov/whisper.cpp")

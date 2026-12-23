@@ -24,10 +24,10 @@ Scripts em `scripts/` (nesta pasta da skill). Rode cada um com `--help` ou sem a
 ## 1. Preparar
 
 - Descubra pelo pedido: arquivo, formato (`short` ou `longo`) e assunto. Só pergunte o que não der para deduzir.
-- Crie `~/video-editor/<nome-curto>/`. Mídia e projeto precisam ficar dentro da home: o FilmCraft roda em Flatpak e não enxerga `/tmp`.
+- Crie `~/video-editor/<nome-curto>/`. Mídia e projeto precisam ficar dentro da home: no Linux, o FilmCraft roda em Flatpak e não enxerga `/tmp`.
 - Transcreva, passando os nomes técnicos do vídeo em `--termos`:
   `transcrever.py <gravação> <pasta> --termos "Arch Linux, systemd, ..."`
-- Falta o `whisper-cli`? Peça para a pessoa rodar `! sudo pacman -S whisper-cpp`.
+- Falta o `whisper-cli`? Peça para a pessoa rodar `! sudo pacman -S whisper-cpp` (no Mac, `! brew install whisper.cpp`).
 - Leia a transcrição e corrija palavras erradas no campo `t` de `transcricao.json` (as legendas saem dali). Não mude `i`, `ini`, `fim` nem a quantidade de palavras.
 - Se houver gravação de tela, extraia quadros com ffmpeg nos momentos importantes e **olhe para eles**. É assim que se sabe onde dar zoom; pela transcrição, seria chute.
 

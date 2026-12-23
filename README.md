@@ -16,15 +16,47 @@ As duas pastas precisam ficar lado a lado. Se você já tem versões delas insta
 
 ## Requisitos
 
-Feita e testada só no Linux (Arch).
-
 | O quê | Para quê |
 |---|---|
-| Python 3, `ffmpeg` | todos os scripts (sem pacotes do pip) |
+| Python 3, `ffmpeg` com libass | todos os scripts (sem pacotes do pip) |
 | Node.js 22 ou mais novo | renderizar as animações (sem pacotes do npm) |
-| Chromium | desenhar os quadros: `npx playwright install chromium-headless-shell` |
-| FilmCraft, em Flatpak (`ai.storyteller.filmcraft`) | montar a timeline e exportar |
-| `whisper-cli` | transcrever a voz: `sudo pacman -S whisper-cpp` |
+| Chromium | desenhar os quadros |
+| FilmCraft | montar a timeline e exportar |
+| `whisper-cli` | transcrever a voz |
+
+### Mac
+
+Adaptada para o macOS, mas **ainda não testada em um Mac de verdade**.
+
+```sh
+brew install python node ffmpeg-full whisper.cpp
+brew install --cask filmcraft
+npx playwright install chromium-headless-shell
+echo 'export PATH="$(brew --prefix ffmpeg-full)/bin:$PATH"' >> ~/.zshrc
+```
+
+Instale também as fontes da skill, usadas nos textos feitos dentro do FilmCraft:
+
+```sh
+cp editar-video/assets/fontes/*.ttf ~/Library/Fonts/
+```
+
+Abra um terminal novo depois. O `ffmpeg` comum do Homebrew não serve para os cartões de código, porque vem sem libass. O `ffmpeg-full` não entra no PATH sozinho, por isso a última linha.
+
+### Linux (Arch)
+
+É onde a skill é usada e testada.
+
+```sh
+sudo pacman -S python nodejs npm ffmpeg whisper-cpp flatpak
+npx playwright install chromium-headless-shell
+```
+
+O FilmCraft precisa ser a versão Flatpak (`ai.storyteller.filmcraft`), disponível nos [downloads do projeto](https://github.com/storytold/filmcraft/releases/latest).
+
+### Se algo não for encontrado
+
+As variáveis `FILMCRAFT_BIN`, `CHROMIUM` e `WHISPER_CLI` aceitam o caminho do executável. Se a animação falhar por causa da placa de vídeo, use `MOTION_CPU=1`.
 
 Modelo de transcrição:
 

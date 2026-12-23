@@ -9,6 +9,7 @@
 import argparse
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -92,17 +93,19 @@ def main():
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, "
            "Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
            "Alignment, MarginL, MarginR, MarginV, Encoding\n"
-           f"Style: D,{BRAND['fonte_codigo']},50,&H00FFFFFF,&HFFFFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,"
+           f"Style: D,{'JetBrains Mono' if sys.platform == 'darwin' else BRAND['fonte_codigo']},50,&H00FFFFFF,&HFFFFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,"
            "0,0,1,0,0,7,0,0,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Text\n"
            + "".join(f"Dialogue: {i},0:00:00.00,{end},D,{t}\n" for i, t in enumerate(ev)))
     with tempfile.TemporaryDirectory() as tmp:
         (Path(tmp) / "c.ass").write_text(doc, encoding="utf-8")
+        for f in (Path(__file__).resolve().parent.parent / "assets/fontes").glob("*.ttf"):
+            shutil.copy(f, tmp)
         p = subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
-                            f"color=0x{BRAND['fundo'][1:]}:s={W}x{H}:r={FPS}:d={a.segundos}", "-vf", "ass=c.ass",
+                            f"color=0x{BRAND['fundo'][1:]}:s={W}x{H}:r={FPS}:d={a.segundos}", "-vf", "ass=c.ass:fontsdir=.",
                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p",
                             str(Path(a.saida).resolve())], cwd=tmp, capture_output=True, text=True)
     if p.returncode:
-        sys.exit(p.stderr)
+        sys.exit(p.stderr + ("\nEste ffmpeg nao tem libass. No Mac: brew install ffmpeg-full" if "No such filter: 'ass'" in p.stderr else ""))
     print(a.saida)
 
 

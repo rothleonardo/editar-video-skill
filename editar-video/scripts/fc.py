@@ -21,6 +21,7 @@ import time
 from pathlib import Path
 
 APP = "ai.storyteller.filmcraft"
+MAC = sys.platform == "darwin"
 PORT = int(os.environ.get("FILMCRAFT_CONTROL_PORT", "9886"))
 STATE = Path(os.environ.get("XDG_STATE_HOME", Path.home() / ".local/state")) / "editar-video"
 TOKEN = STATE / "token"
@@ -97,7 +98,22 @@ class FilmCraft:
         raise FilmCraftError("tarefa em segundo plano passou do tempo limite")
 
 
+def launcher():
+    """Como abrir o editor: FILMCRAFT_BIN, o aplicativo do Mac ou o Flatpak."""
+    if os.environ.get("FILMCRAFT_BIN"):
+        return [os.environ["FILMCRAFT_BIN"]]
+    if not MAC:
+        return ["flatpak", "run", APP]
+    for base in (Path("/Applications"), Path.home() / "Applications"):
+        exe = base / "FilmCraft.app/Contents/MacOS/FilmCraft"
+        if exe.exists():
+            return [str(exe)]
+    raise FilmCraftError("FilmCraft nao encontrado. Instale com: brew install --cask filmcraft")
+
+
 def running():
+    if MAC:
+        return subprocess.run(["pgrep", "-x", "FilmCraft"], capture_output=True).returncode == 0
     out = subprocess.run(["flatpak", "ps", "--columns=application"], capture_output=True, text=True).stdout
     return APP in out.split()
 
@@ -111,13 +127,14 @@ def start(project=None):
         if running():
             raise FilmCraftError("o FilmCraft ja esta aberto sem o canal de controle. "
                                  "Peca para a pessoa salvar e fechar, e rode `start` de novo.")
+        cmd = launcher()
         STATE.mkdir(parents=True, exist_ok=True)
         fd = os.open(TOKEN, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
         with os.fdopen(fd, "w") as f:
             f.write(secrets.token_hex(32))
         env = dict(os.environ, FILMCRAFT_CONTROL_TOKEN=TOKEN.read_text())
         log = open(STATE / "filmcraft.log", "w")
-        subprocess.Popen(["flatpak", "run", APP, "--control", str(PORT), "--empty", "--no-recover"],
+        subprocess.Popen([*cmd, "--control", str(PORT), "--empty", "--no-recover"],
                          env=env, stdout=log, stderr=log, stdin=subprocess.DEVNULL, start_new_session=True)
         for _ in range(60):
             time.sleep(0.5)
